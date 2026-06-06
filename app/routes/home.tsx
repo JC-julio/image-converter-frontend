@@ -1,13 +1,17 @@
 import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
+import { Converter } from "../converter/Converter";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
+    { title: "Conversor & Otimizador de Imagens" },
+    {
+      name: "description",
+      content:
+        "Converta entre JPG, PNG e WebP e comprima imagens localmente, sem serviços externos.",
+    },
   ];
 }
 
 export default function Home() {
-  return <Welcome />;
+  return <Converter />;
 }
